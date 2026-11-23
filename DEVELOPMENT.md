@@ -4,7 +4,7 @@ Gate Control Center is developed in a private source repository. This public arc
 
 It intentionally does **not** publish source code, commit hashes, branches, authors, email addresses, diffs, private repository links, credentials, or operational secrets.
 
-**Coverage:** 519 published commits from **August 1, 2026** through **November 15, 2026**.
+**Coverage:** 522 published commits from **August 1, 2026** through **November 22, 2026**.
 
 Entries are listed chronologically, from the beginning of the project.
 
@@ -628,6 +628,11 @@ Entries are listed chronologically, from the beginning of the project.
 - Show Gate API access modes in My Permissions
 - Add Gate capability refresh lifecycle
 - Harden Gate VM operator workflow
+### November 22, 2026
+
+- Add subaccount capability lifecycle
+- Track Gate observer runtime directory boot policy
+- Document Gate observer runtime recovery and boot verification
 
 ---
 
