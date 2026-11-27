@@ -4,7 +4,7 @@ Gate Control Center is developed in a private source repository. This public arc
 
 It intentionally does **not** publish source code, commit hashes, branches, authors, email addresses, diffs, private repository links, credentials, or operational secrets.
 
-**Coverage:** 522 published commits from **August 1, 2026** through **November 22, 2026**.
+**Coverage:** 523 published commits from **August 1, 2026** through **November 27, 2026**.
 
 Entries are listed chronologically, from the beginning of the project.
 
@@ -633,6 +633,9 @@ Entries are listed chronologically, from the beginning of the project.
 - Add subaccount capability lifecycle
 - Track Gate observer runtime directory boot policy
 - Document Gate observer runtime recovery and boot verification
+### November 27, 2026
+
+- Preserve sanitized subaccount lifecycle failure diagnostics
 
 ---
 

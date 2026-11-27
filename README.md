@@ -69,12 +69,13 @@ GCC is actively developed in a private source repository. This public activity f
 
 <!-- gcc-development-activity:start -->
 
-**Private `main` history:** **522** published commits from **August 1, 2026** through **November 22, 2026**.
+**Private `main` history:** **523** published commits from **August 1, 2026** through **November 27, 2026**.
 
-**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 55
+**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 56
 
 ### Recent activity
 
+- **2026-11-27** — Preserve sanitized subaccount lifecycle failure diagnostics
 - **2026-11-22** — Document Gate observer runtime recovery and boot verification
 - **2026-11-22** — Track Gate observer runtime directory boot policy
 - **2026-11-22** — Add subaccount capability lifecycle
@@ -86,7 +87,6 @@ GCC is actively developed in a private source repository. This public activity f
 - **2026-11-15** — Add Gate API capability snapshot foundation
 - **2026-11-15** — Clarify Exchange API configured state
 - **2026-11-15** — Update security architecture documentation
-- **2026-11-14** — Move grid market labels to right gutter
 
 [**View the complete development history →**](DEVELOPMENT.md)
 
