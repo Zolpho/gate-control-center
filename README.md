@@ -69,12 +69,15 @@ GCC is actively developed in a private source repository. This public activity f
 
 <!-- gcc-development-activity:start -->
 
-**Private `main` history:** **523** published commits from **August 1, 2026** through **November 27, 2026**.
+**Private `main` history:** **526** published commits from **August 1, 2026** through **November 27, 2026**.
 
-**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 56
+**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 59
 
 ### Recent activity
 
+- **2026-11-27** — Add Spot Martingale configuration preview
+- **2026-11-27** — Fix Demo monitoring session restoration
+- **2026-11-27** — Add read-only Spot Martingale monitoring
 - **2026-11-27** — Preserve sanitized subaccount lifecycle failure diagnostics
 - **2026-11-22** — Document Gate observer runtime recovery and boot verification
 - **2026-11-22** — Track Gate observer runtime directory boot policy
@@ -84,9 +87,6 @@ GCC is actively developed in a private source repository. This public activity f
 - **2026-11-15** — Show Gate API access modes in My Permissions
 - **2026-11-15** — Use cached Gate capabilities in My Permissions
 - **2026-11-15** — Add read-only Gate capability refresh
-- **2026-11-15** — Add Gate API capability snapshot foundation
-- **2026-11-15** — Clarify Exchange API configured state
-- **2026-11-15** — Update security architecture documentation
 
 [**View the complete development history →**](DEVELOPMENT.md)
 

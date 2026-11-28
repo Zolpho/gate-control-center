@@ -4,7 +4,7 @@ Gate Control Center is developed in a private source repository. This public arc
 
 It intentionally does **not** publish source code, commit hashes, branches, authors, email addresses, diffs, private repository links, credentials, or operational secrets.
 
-**Coverage:** 523 published commits from **August 1, 2026** through **November 27, 2026**.
+**Coverage:** 526 published commits from **August 1, 2026** through **November 27, 2026**.
 
 Entries are listed chronologically, from the beginning of the project.
 
@@ -636,6 +636,9 @@ Entries are listed chronologically, from the beginning of the project.
 ### November 27, 2026
 
 - Preserve sanitized subaccount lifecycle failure diagnostics
+- Add read-only Spot Martingale monitoring
+- Fix Demo monitoring session restoration
+- Add Spot Martingale configuration preview
 
 ---
 
