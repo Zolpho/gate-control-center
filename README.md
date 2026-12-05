@@ -69,12 +69,14 @@ GCC is actively developed in a private source repository. This public activity f
 
 <!-- gcc-development-activity:start -->
 
-**Private `main` history:** **530** published commits from **August 1, 2026** through **November 29, 2026**.
+**Private `main` history:** **532** published commits from **August 1, 2026** through **December 5, 2026**.
 
-**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 63
+**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 63 · **December:** 2
 
 ### Recent activity
 
+- **2026-12-05** — Merge pull request #18 from Zolpho/martingale-g1-reconciliation
+- **2026-12-05** — Handle documented Martingale reconciliation evidence fail-closed
 - **2026-11-29** — Add guarded Spot Martingale live control scaffolding
 - **2026-11-28** — Clarify Demo Spot Martingale simulation copy
 - **2026-11-28** — Add Demo Spot Martingale creation
@@ -85,8 +87,6 @@ GCC is actively developed in a private source repository. This public activity f
 - **2026-11-27** — Preserve sanitized subaccount lifecycle failure diagnostics
 - **2026-11-22** — Document Gate observer runtime recovery and boot verification
 - **2026-11-22** — Track Gate observer runtime directory boot policy
-- **2026-11-22** — Add subaccount capability lifecycle
-- **2026-11-15** — Harden Gate VM operator workflow
 
 [**View the complete development history →**](DEVELOPMENT.md)
 
