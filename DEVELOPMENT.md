@@ -4,7 +4,7 @@ Gate Control Center is developed in a private source repository. This public arc
 
 It intentionally does **not** publish source code, commit hashes, branches, authors, email addresses, diffs, private repository links, credentials, or operational secrets.
 
-**Coverage:** 532 published commits from **August 1, 2026** through **December 5, 2026**.
+**Coverage:** 535 published commits from **August 1, 2026** through **December 6, 2026**.
 
 Entries are listed chronologically, from the beginning of the project.
 
@@ -654,6 +654,11 @@ Entries are listed chronologically, from the beginning of the project.
 
 - Handle documented Martingale reconciliation evidence fail-closed
 - Merge pull request #18 from Zolpho/martingale-g1-reconciliation
+### December 6, 2026
+
+- Add authenticator lifecycle controls (#17)
+- Fix authenticator lifecycle security review findings
+- Merge pull request #19 from Zolpho/security/authenticator-lifecycle [skip ci]
 
 ---
 

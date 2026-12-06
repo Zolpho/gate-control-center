@@ -69,12 +69,15 @@ GCC is actively developed in a private source repository. This public activity f
 
 <!-- gcc-development-activity:start -->
 
-**Private `main` history:** **532** published commits from **August 1, 2026** through **December 5, 2026**.
+**Private `main` history:** **535** published commits from **August 1, 2026** through **December 6, 2026**.
 
-**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 63 · **December:** 2
+**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 63 · **December:** 5
 
 ### Recent activity
 
+- **2026-12-06** — Merge pull request #19 from Zolpho/security/authenticator-lifecycle [skip ci]
+- **2026-12-06** — Fix authenticator lifecycle security review findings
+- **2026-12-06** — Add authenticator lifecycle controls (#17)
 - **2026-12-05** — Merge pull request #18 from Zolpho/martingale-g1-reconciliation
 - **2026-12-05** — Handle documented Martingale reconciliation evidence fail-closed
 - **2026-11-29** — Add guarded Spot Martingale live control scaffolding
@@ -84,9 +87,6 @@ GCC is actively developed in a private source repository. This public activity f
 - **2026-11-27** — Add Spot Martingale configuration preview
 - **2026-11-27** — Fix Demo monitoring session restoration
 - **2026-11-27** — Add read-only Spot Martingale monitoring
-- **2026-11-27** — Preserve sanitized subaccount lifecycle failure diagnostics
-- **2026-11-22** — Document Gate observer runtime recovery and boot verification
-- **2026-11-22** — Track Gate observer runtime directory boot policy
 
 [**View the complete development history →**](DEVELOPMENT.md)
 
