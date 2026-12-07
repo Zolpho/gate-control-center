@@ -69,24 +69,24 @@ GCC is actively developed in a private source repository. This public activity f
 
 <!-- gcc-development-activity:start -->
 
-**Private `main` history:** **535** published commits from **August 1, 2026** through **December 6, 2026**.
+**Private `main` history:** **546** published commits from **August 1, 2026** through **December 6, 2026**.
 
-**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 63 · **December:** 5
+**By month:** **August:** 237 · **September:** 106 · **October:** 124 · **November:** 63 · **December:** 16
 
 ### Recent activity
 
+- **2026-12-06** — Merge pull request #23 from Zolpho/security/python-dependencies
+- **2026-12-06** — Upgrade GCC Python dependencies for issue 16
+- **2026-12-06** — Merge pull request #22 from Zolpho/security/debian-base-image
+- **2026-12-06** — Pin the Debian base image and apply targeted security updates
+- **2026-12-06** — Merge pull request #21 from Zolpho/security/demo-route-authorization
+- **2026-12-06** — Use the router path for Demo authorization
+- **2026-12-06** — Merge pull request #20 from Zolpho/security/admin-mfa-reset
+- **2026-12-06** — Serialize MFA reset enrollment with password rotation
+- **2026-12-06** — Close Administrator MFA reset security review findings
+- **2026-12-06** — Complete Administrator MFA reset and recovery (#17)
+- **2026-12-06** — Restore portfolio history excluding Martingale
 - **2026-12-06** — Merge pull request #19 from Zolpho/security/authenticator-lifecycle [skip ci]
-- **2026-12-06** — Fix authenticator lifecycle security review findings
-- **2026-12-06** — Add authenticator lifecycle controls (#17)
-- **2026-12-05** — Merge pull request #18 from Zolpho/martingale-g1-reconciliation
-- **2026-12-05** — Handle documented Martingale reconciliation evidence fail-closed
-- **2026-11-29** — Add guarded Spot Martingale live control scaffolding
-- **2026-11-28** — Clarify Demo Spot Martingale simulation copy
-- **2026-11-28** — Add Demo Spot Martingale creation
-- **2026-11-28** — Add Spot Martingale exposure and risk illustration
-- **2026-11-27** — Add Spot Martingale configuration preview
-- **2026-11-27** — Fix Demo monitoring session restoration
-- **2026-11-27** — Add read-only Spot Martingale monitoring
 
 [**View the complete development history →**](DEVELOPMENT.md)
 

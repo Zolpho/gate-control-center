@@ -4,7 +4,7 @@ Gate Control Center is developed in a private source repository. This public arc
 
 It intentionally does **not** publish source code, commit hashes, branches, authors, email addresses, diffs, private repository links, credentials, or operational secrets.
 
-**Coverage:** 535 published commits from **August 1, 2026** through **December 6, 2026**.
+**Coverage:** 546 published commits from **August 1, 2026** through **December 6, 2026**.
 
 Entries are listed chronologically, from the beginning of the project.
 
@@ -659,6 +659,17 @@ Entries are listed chronologically, from the beginning of the project.
 - Add authenticator lifecycle controls (#17)
 - Fix authenticator lifecycle security review findings
 - Merge pull request #19 from Zolpho/security/authenticator-lifecycle [skip ci]
+- Restore portfolio history excluding Martingale
+- Complete Administrator MFA reset and recovery (#17)
+- Close Administrator MFA reset security review findings
+- Serialize MFA reset enrollment with password rotation
+- Merge pull request #20 from Zolpho/security/admin-mfa-reset
+- Use the router path for Demo authorization
+- Merge pull request #21 from Zolpho/security/demo-route-authorization
+- Pin the Debian base image and apply targeted security updates
+- Merge pull request #22 from Zolpho/security/debian-base-image
+- Upgrade GCC Python dependencies for issue 16
+- Merge pull request #23 from Zolpho/security/python-dependencies
 
 ---
 
